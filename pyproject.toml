@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-invoice-excel-mcp"
+version = "0.1.0"
+description = "Local privacy-first Python CLI, Desktop GUI & MCP Server to batch extract PDF invoices, customs forms & bank statements into styled Excel (.xlsx)."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+  {name = "Xin Liu (PulseData Labs)", email = "support@vulnpulse.asia"}
+]
+keywords = ["pdf", "excel", "invoice", "mcp", "xlsx", "customs", "accounting", "automation", "pymupdf", "openpyxl"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Office/Business :: Financial :: Accounting",
+  "Topic :: Utilities",
+]
+dependencies = [
+  "pymupdf>=1.24.0",
+  "openpyxl>=3.1.0",
+  "mcp>=1.0.0,<2",
+]
+
+[project.urls]
+Homepage = "https://vulnpulse.asia/hire"
+"Order Custom .exe on Fiverr" = "https://www.fiverr.com/pulsedata_dev/build-a-custom-python-scraper-or-batch-pdf-to-excel-extractor"
+"Hire Author / Direct Quote" = "https://vulnpulse.asia/hire"
+Repository = "https://github.com/Liux1663/pdf-invoice-excel-mcp"
+
+[project.scripts]
+pdf-invoice-excel = "invoice_mcp.cli:main"
+pdf-invoice-excel-mcp = "invoice_mcp.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["invoice_mcp*"]
