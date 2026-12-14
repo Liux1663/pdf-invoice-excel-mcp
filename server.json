@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Liux1663/pdf-invoice-excel-mcp",
   "title": "PDF Invoice & Customs to Excel MCP",
-  "description": "Local zero-API-key MCP server & CLI to batch extract PDF invoices, customs forms & tables into styled Excel (.xlsx).",
+  "description": "Local MCP & CLI to batch extract PDF invoices, customs forms & tables to styled Excel (.xlsx).",
   "repository": {
     "url": "https://github.com/Liux1663/pdf-invoice-excel-mcp",
     "source": "github"
