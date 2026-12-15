@@ -1,5 +1,6 @@
 # PDF Invoice & Customs to Excel — CLI, Desktop GUI & MCP Server (`pdf-invoice-excel-mcp`)
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/Liux1663/pdf-invoice-excel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Liux1663/pdf-invoice-excel-mcp)
 [![PyPI version](https://img.shields.io/pypi/v/pdf-invoice-excel-mcp)](https://pypi.org/project/pdf-invoice-excel-mcp/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
