@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pdf-invoice-excel-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "Local privacy-first Python CLI, Desktop GUI & MCP Server to batch extract PDF invoices, customs forms & bank statements into styled Excel (.xlsx)."
 readme = "README.md"
 license = "MIT"
